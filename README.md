@@ -14,6 +14,11 @@ Audio to Text превращает аудио и видео в текст на �
 - NLLB переводит текст на русский на **CPU**. Для терминологии доступны словари TCM.
 - Интерфейс написан на Rust и Slint (2.0.5). Версия движка Python зафиксирована на 1.5.7.
 
+<table><tr>
+<td width="52%"><img src="assets/video-ru.webp" width="100%" alt="Три участника видеозаписи по очереди говорят. В субтитрах рядом с каждой репликой появляется номер спикера."></td>
+<td><strong>Из видео в текст</strong><br><br>В интервью участвуют трое. Когда один собеседник сменяет другого, в расшифровке появляется номер нового спикера. Так проще найти вопрос и ответ на него.</td>
+</tr></table>
+
 <details>
 <summary>Подготовка среды и запуск из исходников</summary>
 
@@ -46,6 +51,11 @@ Audio to Text transcribes audio and video locally on Windows. It labels speakers
 - FFmpeg extracts audio. faster-whisper transcribes speech with **NVIDIA CUDA** support, and pyannote labels speakers.
 - NLLB translates text into Russian on the **CPU**. TCM terminology dictionaries are included.
 - The Rust/Slint interface is at 2.0.5. The Python backend is frozen at 1.5.7.
+
+<table><tr>
+<td><strong>From audio to text</strong><br><br>The same conversation continues in an audio file. Each speaker gets a separate line in the Russian transcript, so you can follow the exchange without replaying the recording.</td>
+<td width="52%"><img src="assets/audio-en.webp" width="100%" alt="A microphone picks up three voices. Their lines appear one by one in a Russian transcript."></td>
+</tr></table>
 
 <details>
 <summary>Environment and launch from source</summary>
